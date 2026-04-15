@@ -18,8 +18,8 @@
 #include <ArduinoJson.h>
 #include <time.h>
 
-const char* ssid     = "Sakaran_Jio_4G";    // <-- change
-const char* password = "Sankaran123#";       // <-- change
+const char* ssid     = "YOUR_WIFI_USERNAME";    // <-- change
+const char* password = "YOUR_WIFI_PASSWORD";       // <-- change
 
 // ── Gemini API key — get one free at https://aistudio.google.com/ ──
 const char* GEMINI_API_KEY = "PAST_YOUR_GOOGLE_API_KEY";  // <-- change

@@ -22,7 +22,7 @@ const char* ssid     = "Sakaran_Jio_4G";    // <-- change
 const char* password = "Sankaran123#";       // <-- change
 
 // ── Gemini API key — get one free at https://aistudio.google.com/ ──
-const char* GEMINI_API_KEY = "AIzaSyBI-diys9akI_tzvhgdWOHsv3Jc2r6_b-w";  // <-- change
+const char* GEMINI_API_KEY = "PAST_YOUR_GOOGLE_API_KEY";  // <-- change
 
 #define SCREEN_WIDTH  128
 #define SCREEN_HEIGHT  64
